@@ -28,12 +28,12 @@ My research focuses on natural language processing and machine learning. My rese
 
 # Publications
 
-1. [SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond](/publication/2025-06-08-synlogic-synthesizing-verifiable-reasoning-data) — *Junteng Liu*, Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He. Arxiv, 2025. (First author)
-2. [On the Perception Bottleneck of VLMs for Chart Understanding](/publication/2025-03-01-on-the-perception-bottleneck-of-vlms-for-chart-understanding) — *Junteng Liu*, Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He. Arxiv, 2025. (First author)
-3. [On the Universal Truthfulness Hyperplane Inside LLMs](/publication/2024-11-01-on-the-universal-truthfulness-hyperplane-inside-llms) — *Junteng Liu*, Shiqi Chen, Yu Cheng, Junxian He. EMNLP 2024. (First author)
-4. [In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation](/publication/2024-07-01-in-context-sharpness-as-alerts-an-inner-representation-perspective) — Shiqi Chen, Miao Xiong, *Junteng Liu*, Zhengxuan Wu, Teng Xiao, Siyang Gao, Junxian He. ICML 2024.
-5. [C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models](/publication/2023-12-01-ceval-a-multi-level-multi-discipline-chinese-evaluation-suite) — Yuzhen Huang, Yuzhuo Bai, Zhihao Zhu, Junlei Zhang, Jinghan Zhang, Tangjun Su, *Junteng Liu*, Chuancheng Lv, Yikai Zhang, Jiayi Lei, Yao Fu, Maosong Sun, Junxian He. NeurIPS 2023.
-6. [Composing Parameter-Efficient Modules with Arithmetic Operations](/publication/2023-12-01-composing-parameter-efficient-modules-with-arithmetic-operations) — Jinghan Zhang, Shiqi Chen, *Junteng Liu*, Junxian He. NeurIPS 2023.
+1. [SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond]({{ site.baseurl }}/publication/2025-06-08-synlogic-synthesizing-verifiable-reasoning-data) — *Junteng Liu*, Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He. Arxiv, 2025. (First author)
+2. [On the Perception Bottleneck of VLMs for Chart Understanding]({{ site.baseurl }}/publication/2025-03-01-on-the-perception-bottleneck-of-vlms-for-chart-understanding) — *Junteng Liu*, Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He. Arxiv, 2025. (First author)
+3. [On the Universal Truthfulness Hyperplane Inside LLMs]({{ site.baseurl }}/publication/2024-11-01-on-the-universal-truthfulness-hyperplane-inside-llms) — *Junteng Liu*, Shiqi Chen, Yu Cheng, Junxian He. EMNLP 2024. (First author)
+4. [In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation]({{ site.baseurl }}/publication/2024-07-01-in-context-sharpness-as-alerts-an-inner-representation-perspective) — Shiqi Chen, Miao Xiong, *Junteng Liu*, Zhengxuan Wu, Teng Xiao, Siyang Gao, Junxian He. ICML 2024.
+5. [C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models]({{ site.baseurl }}/publication/2023-12-01-ceval-a-multi-level-multi-discipline-chinese-evaluation-suite) — Yuzhen Huang, Yuzhuo Bai, Zhihao Zhu, Junlei Zhang, Jinghan Zhang, Tangjun Su, *Junteng Liu*, Chuancheng Lv, Yikai Zhang, Jiayi Lei, Yao Fu, Maosong Sun, Junxian He. NeurIPS 2023.
+6. [Composing Parameter-Efficient Modules with Arithmetic Operations]({{ site.baseurl }}/publication/2023-12-01-composing-parameter-efficient-modules-with-arithmetic-operations) — Jinghan Zhang, Shiqi Chen, *Junteng Liu*, Junxian He. NeurIPS 2023.
 
 # Awards
 
