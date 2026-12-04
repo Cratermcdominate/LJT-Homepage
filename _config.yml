@@ -89,6 +89,7 @@ breadcrumbs: false
 timezone: Etc/UTC
 permalink: /:categories/:title/
 encoding: "utf-8"
+markdown_ext: "markdown,mkdown,mkdn,mkd,md"
 
 kramdown:
   input: GFM
@@ -99,6 +100,24 @@ kramdown:
 sass:
   sass_dir: _sass
   style: compressed
+
+include:
+  - .htaccess
+  - _pages
+  - files
+exclude:
+  - "*.sublime-project"
+  - "*.sublime-workspace"
+  - .asset-cache
+  - .bundle
+  - .github
+  - .jekyll-assets-cache
+  - .sass-cache
+  - node_modules
+  - vendor
+keep_files:
+  - .git
+  - .svn
 
 plugins:
   - jekyll-feed
